@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "mapinfo",
+  "version": "${version}",
+  "name": "Map Info",
+  "description": "Previsualiza mapas en el tooltip y muestra quién los creó, dónde (aprox.) y quién los duplicó.",
+  "authors": [ "DeluxeZone" ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [ "com.mapinfo.MapInfoMod" ],
+    "client": [ "com.mapinfo.client.MapInfoClient" ],
+    "jade": [ "com.mapinfo.jade.MapInfoJadePlugin" ]
+  },
+  "mixins": [ "mapinfo.mixins.json" ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.1",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "jade": "*"
+  }
+}

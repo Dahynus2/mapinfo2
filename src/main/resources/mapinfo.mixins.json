@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.mapinfo.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "MapItemMixin",
+    "EmptyMapItemMixin",
+    "CartographyTableMenuMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
